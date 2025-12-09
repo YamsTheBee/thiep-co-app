@@ -1,0 +1,4 @@
+{
+    // Ceci dit au linter CSS d'ignorer les directives non reconnues
+    "css.lint.unknownAtRules": "ignore" 
+}
